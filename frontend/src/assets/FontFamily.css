@@ -1,0 +1,24 @@
+@font-face {
+    font-family: fashionable;
+    src: url('./fonts/FASHIONABLE.TTF');
+}
+
+@font-face {
+    font-family: luxirossa;
+    src: url('./fonts/LUXUROSSA.TTF');
+}
+
+@font-face {
+    font-family: royalSerif;
+    src: url('./fonts/ROYAL-SERIF.TTF');
+}
+
+.text-fashion {
+    font-family: fashionable;
+}
+.text-luxi {
+    font-family: luxirossa;
+}
+.text-royalSerif {
+    font-family: royalSerif;
+}

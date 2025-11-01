@@ -1,0 +1,12 @@
+<FloatingInput
+  id="email"
+  label="Email"
+  type="email"
+  value={email}
+  onChange={handleChange}
+  fontVariant="fashion"    // 'default' | 'fashion' | 'luxi' | 'royalSerif'
+  colorVariant="primary"   // 'primary' | 'secondary' | 'accent' | 'success' | 'error'
+  icon={<MailIcon />}
+  error="Message d'erreur"
+  required
+/>

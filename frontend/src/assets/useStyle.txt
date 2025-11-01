@@ -1,0 +1,21 @@
+{/* Hero title */}
+<h1 className="text-giant text-primary text-fashion">
+    Precious Stone 💎
+</h1>
+
+{/* Subtitle */}
+<h2 className="text-subtitle text-secondary text-luxi mt-4">
+    Collection Exclusive 2025
+</h2>
+
+{/* Title */}
+<h3 className="text-title text-accent mt-8">Nos Pierres Précieuses</h3>
+
+{/* Paragraph */}
+<p className="text-paragraph text-secondary-light mt-4">
+    Découvrez notre collection unique de pierres précieuses sélectionnées
+    avec soin pour leur beauté exceptionnelle.
+</p>
+
+{/* Giant title pour landing */}
+<h1 className="text-giant text-primary-light text-royalSerif">LUXE</h1>

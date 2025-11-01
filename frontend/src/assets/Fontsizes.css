@@ -1,0 +1,27 @@
+/* Adding typography hierarchy classes */
+.text-paragraph {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.text-subtitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.text-title {
+  font-size: 1.875rem;
+  font-weight: 600;
+}
+
+.text-hero {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.text-giant {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
